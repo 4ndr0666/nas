@@ -1,6 +1,6 @@
 # ──────────────────────────────────────────────────────────────────────────────
-# 4NDR0666OS ABSOLUTE CONTAINMENT MANIFEST [v2.0]
-# Combined: Local Ops + Tradecraft + escalation + VS/MSVC + Multi-Log
+# 4NDR0666OS UNIFIED SET - ABSOLUTE CONTAINMENT MANIFEST [v2.1]
+# Combined: Local Ops + Tradecraft + Escalation + VS/MSVC + Multi-Log + Suite
 # ──────────────────────────────────────────────────────────────────────────────
 
 # == 1. SECRETS, IDENTITY & CREDENTIALS ==
@@ -19,22 +19,22 @@ auth_tokens.json
 project.p2p
 
 # == 2. OFFENSIVE TRADECRAFT & RESEARCH ==
-compare         
-0-tests/*        
-recon_results/  
+compare
+0-tests/*
+recon_results/
 threat_reports/
-payload_stubs/  
-scans/         
-targets.txt    
+payload_stubs/
+scans/
+targets.txt
 payloads/generated_*
-.gemini/       
+.gemini/
 GEMINI.md
 .ai_checkpoints/
 .prompt_history/
 matrix_cache.json
 finalize_temp/
-.burp/          
-.ZAP/           
+.burp/
+.ZAP/
 *.session
 *.lock
 *lock
@@ -154,6 +154,8 @@ logs/
 *.tmp*
 *.cache*
 *.part
+testing/
+backups/
 
 # == 8. ARCHIVES & RECON MEDIA ==
 *.zip
@@ -176,3 +178,10 @@ logs/
 *.webp
 *.deb
 *.rpm
+
+# == 9. 4NDR0NEERING RUNTIME STATE & TRANSIENT PATCHES ==
+# Generated ledger, evidence logs, manifests, bundles, and local diff patches must
+# stay untracked so clean-worktree certification checks stay meaningful.
+.4ndr0/
+*.bundle
+*.patch
